@@ -1,0 +1,5 @@
+GOOGLE_APPLICATION_CREDENTIALS = "./src/database/credenciais.json"
+
+.env
+node_modules
+credenciais.json
